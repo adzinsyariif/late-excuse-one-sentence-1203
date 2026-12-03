@@ -1,6 +1,12 @@
+"""One-sentence late excuse for the make.fun bounty.
+
+Writes the final entry line to (MAKEFUN_OUTPUT_DIR or /output)/entry.txt.
+Deterministic, no network, no cwd-relative reads.
+"""
+
 import os
 
-ENTRY_TEXT = "Sorry I'm late, my GPS rerouted me through a parade and I ended up marching two blocks holding someone else's tuba."
+ENTRY_TEXT = "Sorry I'm late, a goose stole my shoe at the crosswalk and I had to negotiate its return with half my breakfast sandwich."
 
 
 def main():
